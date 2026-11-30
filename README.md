@@ -6,6 +6,8 @@ This repository contains a custom GitHub Actions Runner image based on the offic
 
 The image is published for Linux AMD64 and ARM64. The publishing workflow uses QEMU to build the ARM64 runner image.
 
+Pushes to `main` publish an image when the Dockerfile or its publishing workflow changes. Use **Build and Push Docker Image** in Actions to rebuild manually.
+
 ```
 ghcr.io/marxbiotech/actions-runner:latest
 ```
