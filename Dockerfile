@@ -1,6 +1,6 @@
 # Custom GitHub Actions Runner with additional tools
 # Based on the official GitHub Actions Runner image
-FROM ghcr.io/actions/actions-runner:2.338.2
+FROM ghcr.io/actions/actions-runner:2.339.1
 
 # Switch to root user for installation
 USER root
